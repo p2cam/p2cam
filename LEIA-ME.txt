@@ -1,0 +1,27 @@
+REXCLOUD — site público separado do servidor administrativo
+
+Páginas estáticas: apresentação, privacidade, termos e suporte.
+Nenhuma URL do painel, token, lista comercial ou IP da VPS está incluído.
+
+Antes de publicar:
+1. Execute python3 CONFIGURAR.py no terminal e informe e-mail válido
+   e nome/razão social real do responsável pelo aplicativo.
+2. Revise as páginas em public/. A política foi preparada a partir
+   da versão Roku 1.0.1 e do código do painel atual disponível.
+   Confirme os prazos de retenção, destinatários dos dados, responsáveis
+   e práticas reais de tratamento. Este é um modelo para revisão;
+   não constitui certificação jurídica nem aprovação pela Roku.
+3. Abra public/index.html no navegador para conferir.
+
+Hospedagem GitHub Pages:
+- Crie um repositório público novo, por exemplo rexcloud-info.
+- Envie SOMENTE o conteúdo de public/ (arquivos HTML e pasta assets).
+- Settings > Pages > Deploy from a branch > main > / (root) > Save.
+- Aguarde a URL exibida no GitHub Pages e abra as 4 páginas sem login.
+- Exemplo de endereços (substitua SEU-USUARIO pela conta real):
+  https://SEU-USUARIO.github.io/rexcloud-info/
+  https://SEU-USUARIO.github.io/rexcloud-info/privacidade.html
+  https://SEU-USUARIO.github.io/rexcloud-info/termos.html
+  https://SEU-USUARIO.github.io/rexcloud-info/suporte.html
+- Na Roku, use estas URLs efetivamente publicadas nos respectivos campos.
+Não use links fictícios no cadastro de certificação.
